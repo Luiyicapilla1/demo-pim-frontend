@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+input,
+select,
+button,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:root {
+  --bg: #15171a;
+  --bg-2: #1b1e22;
+  --bg-3: #232730;
+  --bg-sunken: #101215;
+
+  --line: #2a2f37;
+  --line-soft: #1f242a;
+
+  --ink: #e8e3d6;
+  --ink-2: #b8b1a2;
+  --ink-3: #807a6e;
+  --ink-4: #5a554c;
+
+  --accent: #c89665;
+  --accent-2: #d4a878;
+  --accent-glow: rgba(200, 150, 101, 0.15);
+
+  --new: #94b380;
+  --new-glow: rgba(148, 179, 128, 0.14);
+  --mod: #c89665;
+  --mod-glow: rgba(200, 150, 101, 0.18);
+  --rm: #c47868;
+  --rm-glow: rgba(196, 120, 104, 0.16);
+
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+  --r-xl: 16px;
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
+  --font-serif:
+    "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+    "Times New Roman", serif;
+
+  --ease: cubic-bezier(0.2, 0.65, 0.25, 1);
+  --t-fast: 0.15s var(--ease);
+  --t-med: 0.28s var(--ease);
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+code,
+kbd {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 999px;
+  border: 2px solid var(--bg);
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-4);
+}
